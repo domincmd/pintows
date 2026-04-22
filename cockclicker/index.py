@@ -1,4 +1,7 @@
 import pygame
+import os
+
+os.environ["SDL_VIDEO_X11_WMCLASS"] = "program"
 
 pygame.init()
 
@@ -19,7 +22,7 @@ font = pygame.font.Font(None, 36)
 
 # ---- IMAGE LOADING ----
 # Load high quality original
-original_cock = pygame.image.load("cock.png").convert_alpha()
+original_cock = pygame.image.load("/home/tony/pintows/programs/cockclicker/cock.png").convert_alpha()
 
 # Pre-scale both versions ONCE
 cock_small = pygame.transform.scale(original_cock, (210, 270))
@@ -35,14 +38,14 @@ old_center = cock_rect.center
 ui_rect = pygame.Rect(500, 0, 300, 600)
 
 ui_buttons = [
-    [{"pos": (500, 0, 300, 50), "name": "copo de leite", "price": 5, "cps": 0.2}, "/home/felipe/pintows/cockclicker/items/leite.png"],
-    [{"pos": (500, 60, 300, 50), "name": "galao de leite", "price": 10, "cps": 0.5}, "/home/felipe/pintows/cockclicker/items/galao.png"],
-    [{"pos": (500, 120, 300, 50), "name": "viagra", "price": 20, "cps": 2}, "/home/felipe/pintows/cockclicker/items/viagra.png"],
-    [{"pos": (500, 180, 300, 50), "name": "mario (2px)", "price": 100, "cps": 15}, "/home/felipe/pintows/cockclicker/items/mario.png"],
-    [{"pos": (500, 240, 300, 50), "name": "mineirinho", "price": 200, "cps": 40}, "/home/felipe/pintows/cockclicker/items/mineirinho.png"],
-    [{"pos": (500, 300, 300, 50), "name": "gato do yl", "price": 500, "cps": 150}, "/home/felipe/pintows/cockclicker/items/gato.png"],
-    [{"pos": (500, 360, 300, 50), "name": "barry", "price": 1000, "cps": 350}, "/home/felipe/pintows/cockclicker/items/barry.png"],
-    [{"pos": (500, 420, 300, 50), "name": "surpresa (?)", "price": 2000, "cps": 1}, "/home/felipe/pintows/cockclicker/items/surpresa.png"],
+    [{"pos": (500, 0, 300, 50), "name": "copo de leite", "price": 5, "cps": 0.2}, "/home/tony/pintows/programs/cockclicker/items/leite.png"],
+    [{"pos": (500, 60, 300, 50), "name": "galao de leite", "price": 10, "cps": 0.5}, "/home/tony/pintows/programs/cockclicker/items/galao.png"],
+    [{"pos": (500, 120, 300, 50), "name": "viagra", "price": 20, "cps": 2}, "/home/tony/pintows/programs/cockclicker/items/viagra.png"],
+    [{"pos": (500, 180, 300, 50), "name": "mario (2px)", "price": 100, "cps": 15}, "/home/tony/pintows/programs/cockclicker/items/mario.png"],
+    [{"pos": (500, 240, 300, 50), "name": "mineirinho", "price": 200, "cps": 40}, "/home/tony/pintows/programs/cockclicker/items/mineirinho.png"],
+    [{"pos": (500, 300, 300, 50), "name": "gato do yl", "price": 500, "cps": 150}, "/home/tony/pintows/programs/cockclicker/items/gato.png"],
+    [{"pos": (500, 360, 300, 50), "name": "barry", "price": 1000, "cps": 350}, "/home/tony/pintows/programs/cockclicker/items/barry.png"],
+    [{"pos": (500, 420, 300, 50), "name": "surpresa (?)", "price": 2000, "cps": 1}, "/home/tony/pintows/programs/cockclicker/items/surpresa.png"],
 ]
 
 ONE_SECOND = pygame.USEREVENT + 1

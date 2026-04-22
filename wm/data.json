@@ -1,0 +1,32 @@
+[
+    {
+        "name": "test",
+        "extension": ".penisge",
+        "icon": "",
+        "position": [
+            27,
+            263
+        ],
+        "command": "calc"
+    },
+    {
+        "name": "pint",
+        "extension": ".sex",
+        "icon": "pint.png",
+        "position": [
+            179,
+            252
+        ],
+        "command": "sh /home/tony/pintows/programs/pint/index.py"
+    },
+    {
+	"name": "cock clicker",
+	"extension": ".sex",
+	"icon": "pint.png",
+	"position": [
+	    0,
+	    0
+	],
+	"command": "python /home/tony/pintows/programs/cockclickr/index.py"
+    }
+]
